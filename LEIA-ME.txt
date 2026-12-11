@@ -1,0 +1,26 @@
+SITE WALBER MAIA ADVOCACIA - INSTRUCOES DE PUBLICACAO
+
+Arquivos:
+  index.html      - pagina do site
+  img/            - logotipo e icones
+  robots.txt, sitemap.xml - arquivos para o Google
+  CNAME           - informa o dominio ao GitHub Pages (www.walbermaia.adv.br)
+
+Antes de publicar:
+  1. Registre o dominio em https://registro.br (ex.: walbermaia.adv.br).
+  2. Se escolher outro dominio, substitua "www.walbermaia.adv.br" em
+     index.html, robots.txt, sitemap.xml e CNAME.
+
+Publicacao gratuita (GitHub Pages):
+  1. Crie uma conta em https://github.com
+  2. Crie um repositorio publico (ex.: site) e envie todos os arquivos desta pasta.
+  3. Em Settings > Pages, escolha a branch "main" e salve.
+  4. Em Settings > Pages > Custom domain, informe www.walbermaia.adv.br
+     e marque "Enforce HTTPS" quando disponivel.
+  5. No painel do Registro.br, em DNS, crie um registro CNAME
+     "www" apontando para SEU-USUARIO.github.io
+
+Google:
+  1. Cadastre o site em https://search.google.com/search-console
+  2. Envie o sitemap: https://www.walbermaia.adv.br/sitemap.xml
+  3. Atualize o Perfil da Empresa no Google com o endereco do site.
